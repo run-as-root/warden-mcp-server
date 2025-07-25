@@ -2,6 +2,10 @@
 
 A comprehensive Model Context Protocol (MCP) server that provides seamless integration between AI assistants and Warden + Magento 2 development environments. This server enables AI assistants to interact directly with your Warden-managed Magento projects, automating common development tasks and providing intelligent assistance for complex workflows.
 
+<a href="https://glama.ai/mcp/servers/@run-as-root/warden-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@run-as-root/warden-mcp-server/badge" alt="Warden Magento Server MCP server" />
+</a>
+
 ## Features
 
 This MCP server transforms your AI assistant into a powerful development companion for Warden + Magento 2 projects by providing:
