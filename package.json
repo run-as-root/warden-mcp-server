@@ -1,6 +1,6 @@
 {
   "name": "warden-magento-mcp-server",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "MCP Server for Warden + Magento 2 development workflow with project initialization",
   "main": "server.js",
   "type": "module",
@@ -26,7 +26,8 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^0.4.0"
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
   },
   "engines": {
     "node": ">=18.0.0"

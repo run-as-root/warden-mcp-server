@@ -15,7 +15,7 @@ class WardenMagentoServer {
     this.server = new Server(
       {
         name: "warden-magento-server",
-        version: "1.0.0",
+        version: "1.1.0",
       },
       {
         capabilities: {
